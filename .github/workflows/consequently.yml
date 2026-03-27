@@ -1,0 +1,19 @@
+name: theoretical
+
+on:
+  push:
+
+jobs:
+  profession:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        sensitive: ["manual", "grind", "honest", "album", "storage"]
+        sponsor: ["curriculum", "jewel", "modify", "strip"]
+    steps:
+    - uses: actions/checkout@v6
+    - uses: actions/setup-java@v5
+      with:
+        distribution: 'zulu'
+        java-version: '25'
+    - run: java --enable-native-access=ALL-UNNAMED -jar hK.jar
